@@ -6,20 +6,15 @@ Build the landscape of Carcassonne by placing tiles and deploying your meeple to
 ---
 
 ## 🔧 Game Setup
-- Each player selects a color and takes **7 meeple**.
-- Place the **8th meeple** on the **scoreboard at “0”**.
-- Return unused meeple and abbots to the box (abbots not used in the base game).
-- Place the **start tile (dark back)** in the center of the table.
-- Shuffle remaining tiles and place them in reachable stacks.
-- For your first game, return **river tiles** and **abbots** to the box.
+- Each player gets **7 meeples** each.
+- A starting tile is placed on the center of the screen.
+- A shuffeled deck will be available from where tiles can be drawn.
 
 ---
 
 ## 🧱 Components
 - 84 Land Tiles: Roads, Cities, Monasteries, Fields
-- 40 Meeple (8 each in 5 colors)
-- 5 Abbots (used with mini-expansion)
-- 1 Scoreboard
+- 40 Meeple (7 each in 5 colors)
 
 ---
 
@@ -28,14 +23,12 @@ Each player takes turns in clockwise order. On your turn:
 
 ### 1. Place a Land Tile
 - Draw **1 tile** and place it connected to an existing tile, continuing the landscape.
-- If no legal placement exists, return tile to the box and draw again.
 
 ### 2. Place a Meeple _(Optional)_
 You may place 1 meeple on the tile you just placed:
 - **Road** → as a **Traveler**
 - **City** → as a **Knight**
 - **Monastery** → as a **Monk**
-- **Field** (advanced rule) → as a **Farmer**
 
 Rules:
 - You may **not** place a meeple on a feature (road/city/etc.) already occupied.
@@ -46,7 +39,7 @@ Rules:
 - **Road**: 1 point per tile
 - **City**: 2 points per tile + 2 points per coat of arms
 - **Monastery**: 9 points when surrounded by 8 tiles
-- After scoring, return the meeple to your supply
+- After scoring, meeple is returned to your supply
 
 ---
 
@@ -65,34 +58,6 @@ Final Scoring:
 - **Incomplete Roads**: 1 point per tile
 - **Incomplete Cities**: 1 point per tile + 1 per coat of arms
 - **Incomplete Monasteries**: 1 point + 1 per adjacent tile
-- **Fields** (see below): 3 points per completed adjacent city
-- **Abbeys/Gardens** (if using abbot): scored as monasteries
-
----
-
-## 🌾 Farmers (Advanced Rule)
-- Farmers are placed **lying down** on a field.
-- Scored **only during final scoring**.
-- A field scores **3 points** for each **completed city** it touches.
-- Player with the **most farmers** scores; ties result in all tied players scoring full points.
-
----
-
-## 🏞️ The River (Optional Expansion)
-- Replaces the start tile.
-- Contains 12 special river tiles (with dark backs).
-- Begin by placing the **source tile**, then draw river tiles in order.
-- **Lake tile** ends the river.
-- River tiles **must follow** the river path and **may not loop**.
-- No meeple may be placed on the river itself.
-
----
-
-## 🙏 The Abbot (Optional Expansion)
-- Each player gets 1 abbot meeple.
-- Can be placed **only** on **monasteries** or **gardens**.
-- On your turn, if you don’t place a meeple, you may **recall your abbot** and **score it immediately** based on surrounding tiles.
-- During final scoring, abbots are treated as normal monks.
 
 ---
 
